@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аудиоплеер</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="track">
+        <h3>Список треков</h3>
+        <div class="track-item" data-src="audio/Karnaval.mp3" data-cover="cover/Karnaval.jpeg">
+            <img src="cover/Karnaval.jpeg" alt="">
+            <li>Карнавал<br><small>Тони Раут, Гарри Топор</small></li>
+        </div>
+        <div class="track-item" data-src="audio/Ares-12.mp3" data-cover="cover/Ares-12.jpeg">
+            <img src="cover/Ares-12.jpeg" alt="">
+            <li>Арес 12<br><small>Тони Раут</small></li>
+        </div>
+        <div class="track-item" data-src="audio/Skovanie.mp3" data-cover="cover/Skovanie.jpeg">
+            <img src="cover/Skovanie.jpeg" alt="">
+            <li>Скованные одной цепью<br><small>Nautilus Pompilius</small></li>
+        </div>
+        <div class="track-item" data-src="audio/Sudno.mp3" data-cover="cover/Sudno.jpeg">
+            <img src="cover/Sudno.jpeg" alt="">
+            <li>Судно<br><small>Molchat Doma</small></li>
+        </div>
+        <div class="track-item" data-src="audio/Killer baby.mp3" data-cover="cover/Killer baby.jpeg">
+            <img src="cover/Killer baby.jpeg" alt="">
+            <li>Killer, baby<br><small>Alfie Castley</small></li>
+        </div>
+    </div>
+
+    <div id="player-block" style="display: none;">
+        <img id="track-cover" src="" alt="Обложка">
+        
+        <div class="track-info">
+            <p id="track-title" class="track-name">Название трека</p>
+            <p id="track-artist" class="artist-name">Исполнитель</p>
+        </div>
+        
+        <div class="progress-container">
+            <span id="current-time">0:00</span>
+            <div id="progress-bar">
+                <div id="progress"></div>
+            </div>
+            <span id="duration">0:00</span>
+        </div>
+
+        <audio id="audio-player"></audio>
+        
+        <div class="controls">
+            <button id="shuffle-btn">🔀 </button>
+            <button id="prev-btn">⏮️</button>
+            <button id="play-btn">▶️</button>
+            <button id="pause-btn">⏸️</button>
+            <button id="next-btn">⏭️</button>
+            <label>
+                🔊
+                <input id="volume-slider" type="range" min="0" max="100" value="50">
+            </label>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
